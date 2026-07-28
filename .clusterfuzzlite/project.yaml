@@ -1,0 +1,14 @@
+language: c
+fuzzing_engines:
+  - libfuzzer
+sanitizers:
+  - address
+  - undefined
+architectures:
+  - x86_64
+fuzzers:
+  - package_session_fuzzer
+  - meta_query_fuzzer
+  - stream_cache_fuzzer
+  - export_rebuild_fuzzer
+  - repair_reopen_fuzzer

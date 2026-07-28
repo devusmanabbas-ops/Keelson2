@@ -1,0 +1,57 @@
+# Build trees
+build/
+build-fuzz/
+build-seeds/
+out/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+*.cmake
+!CMakeLists.txt
+
+# Object / binary artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+kmrpctl
+keelson_inspect
+keelson_tests
+write_seeds
+package_session_fuzzer
+meta_query_fuzzer
+stream_cache_fuzzer
+export_rebuild_fuzzer
+repair_reopen_fuzzer
+
+# Fuzzer runtime
+crashes/
+crash-*
+leak-*
+timeout-*
+oom-*
+slow-unit-*
+*.log
+default.profraw
+default.profdata
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.user
+
+# Python / misc tooling caches
+__pycache__/
+*.pyc
+.cache/
